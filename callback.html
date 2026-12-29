@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt"><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A voltar à app…</title>
+<body>
+<p>A voltar à app… Se nada acontecer, <a id="link" href="#">toca aqui</a>.</p>
+<script>
+  // Passa a resposta do banco (code, state ou erro) para a app, sem a guardar.
+  var target = "patrimonio://enablebanking" + window.location.search;
+  document.getElementById("link").href = target;
+  window.location.replace(target);
+</script>
+</body></html>
